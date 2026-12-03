@@ -1,0 +1,101 @@
+/* Padroniza o cálculo de largura e altura com padding e bordas */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    /* Coloque uma imagem local na mesma pasta do CSS (ex.: fundo.jpg) */
+    background-image:
+        linear-gradient(rgba(27, 67, 50, 0.25), rgba(27, 67, 50, 0.25)),
+        url("fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #dceadc; /* Cor de apoio caso a imagem não carregue */
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #222222;
+    margin: 0;
+    padding: 32px 16px;
+
+    /* Centraliza o cartão na tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Cartão principal */
+.cartao {
+    background-color: rgba(255, 255, 255, 0.94);
+    max-width: 800px;
+    width: 100%;
+    padding: 28px;
+    border-radius: 14px;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+}
+
+/* Cabeçalho centralizado */
+.topo {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.boas-vindas {
+    display: inline-block;
+    background-color: #e6f4ea;
+    color: #1b4332;
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    letter-spacing: 0.8px;
+    margin-bottom: 12px;
+}
+
+h1 {
+    color: #1b4332;
+    font-size: 1.8rem;
+    margin: 0;
+    line-height: 1.3;
+}
+
+/* Imagens internas do cartão */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 24px auto;
+    border-radius: 10px;
+}
+
+/* Títulos, parágrafos e listas */
+h2 {
+    color: #2d6a4f;
+    border-bottom: 2px solid #d8f3dc;
+    padding-bottom: 8px;
+    margin-top: 28px;
+}
+
+h3 {
+    color: #40916c;
+    margin-top: 20px;
+}
+
+p {
+    line-height: 1.7;
+    text-align: left;
+}
+
+ul {
+    line-height: 1.7;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
